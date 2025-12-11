@@ -1,0 +1,41 @@
+# Node modules
+frontend/node_modules/
+
+# Python cache
+backend/__pycache__/
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+
+# Compiled files
+*.pyc
+
+# MongoDB exports
+output.json
+
+# Angular build artifacts
+frontend/.angular/cache/
+
+# Ignore local database
+backend/data/db/
+
+# Ignore coverage
+frontend/coverage/
+
+# Ignore package lock files (optional)
+frontend/package-lock.json
+frontend/yarn.lock
